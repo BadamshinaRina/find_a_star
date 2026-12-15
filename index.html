@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Волшебные подарки</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas id="effects-canvas"></canvas>
+
+<div class="container">
+    <h1>✨ Найди волшебную звёздочку ✨</h1>
+    <p class="subtitle">Загадай желание! В одной из 9 коробок спрятана звёздочка, которая его исполнит.</p>
+
+    <div class="status-bar">
+        <span>Осталось попыток: <b id="attempts-count">3</b></span>
+    </div>
+
+    <div class="gifts-grid" id="gifts-grid"></div>
+
+    <div class="message-box" id="message-box">Выбери любую коробку!</div>
+
+    <button id="restart-btn" class="restart-btn hidden">Сыграть ещё раз</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
